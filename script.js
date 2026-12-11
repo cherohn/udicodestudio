@@ -1,4 +1,4 @@
-﻿/* Udicode Studio — comportamento do site.
+﻿/* UdiCode Studio — comportamento do site.
    O conteúdo das listas vem de orbita.config.js (window.ORBITA_CONFIG). */
 (function () {
   'use strict';
@@ -48,12 +48,12 @@
     return 'https://wa.me/' + (contact.whatsapp || '') + '?text=' + encodeURIComponent(text);
   }
   function quoteText(name) {
-    return 'Olá, Udicode Studio! Quero um orçamento de: ' + name + '.';
+    return 'Olá, UdiCode Studio! Quero um orçamento de: ' + name + '.';
   }
 
   /* ── marca, lugar, ano, contatos ──────────────────── */
   if (brand.name) $$('[data-brand-name]').forEach(function (el) {
-    /* Logotipo: primeira palavra em 800, o resto em 400 ("Udicode Studio"). */
+    /* Logotipo: primeira palavra em 800, o resto em 400 ("UdiCode Studio"). */
     if (el.hasAttribute('data-wordmark')) {
       var parts = brand.name.split(' ');
       el.innerHTML = '<b>' + esc(parts[0]) + '</b>' + (parts.length > 1 ? ' <span class="wordmark-rest">' + esc(parts.slice(1).join(' ')) + '</span>' : '');
@@ -62,7 +62,7 @@
   if (brand.place) $$('[data-place]').forEach(function (el) { el.textContent = brand.place; });
   if (brand.year) $$('[data-year]').forEach(function (el) { el.textContent = brand.year; });
 
-  $$('[data-wa-contact]').forEach(function (a) { a.href = waLink('Olá, Udicode Studio! Gostaria de solicitar um orçamento.'); });
+  $$('[data-wa-contact]').forEach(function (a) { a.href = waLink('Olá, UdiCode Studio! Gostaria de solicitar um orçamento.'); });
   if (contact.whatsappCta) $('[data-wa-label]').textContent = contact.whatsappCta;
   var mail = $('[data-mail]');
   mail.href = 'mailto:' + (contact.email || '') + '?subject=' + encodeURIComponent('Pedido de orçamento');
@@ -153,7 +153,7 @@
   var ex = serviceById(C.heroExample) || services[0];
   if (ex) {
     $('[data-hero-spec]').innerHTML =
-      '<p class="spec-label">Serviço</p><p class="spec-title">' + esc(ex.name) + '</p>' +
+      '<p class="spec-title">' + esc(ex.name) + '</p>' +
       '<dl class="spec-grid">' +
         '<div><dt>Referência</dt><dd class="spec-price">' + (ex.pricePrefix && showPrices ? '<small>' + esc(ex.pricePrefix) + '</small>' : '') +
           esc(showPrices && ex.price ? ex.price : 'A definir na proposta') + '</dd></div>' +
@@ -188,7 +188,6 @@
 
   $('[data-services]').innerHTML = services.map(function (s) {
     return '<article class="service">' +
-      '<div class="service-top"><span class="kicker">' + esc(s.kicker) + '</span></div>' +
       '<h3>' + esc(s.name) + '</h3><p class="desc">' + esc(s.description) + '</p>' +
       checkList(s.includes) + meta(s, 'Prazo') + quoteBtn(s.name, 'btn-primary btn-block') + '</article>';
   }).join('');
@@ -217,7 +216,6 @@
   });
   updateCount();
 
-  if (cp.kicker) $('[data-custom-kicker]').textContent = cp.kicker;
   if (cp.name) $('[data-custom-name]').textContent = cp.name;
   $('[data-custom]').innerHTML =
     '<p class="desc">' + esc(cp.description) + '</p>' + checkList(cp.includes) + meta(cp, 'Prazo') + quoteBtn(cp.name, 'btn-primary');
@@ -294,7 +292,7 @@
     $('[data-picked]').innerHTML = (has ? '<li class="is-need">' + esc(n.service) + '</li>' : '') +
       list.map(function (m) { return '<li>' + esc(m.name) + '</li>'; }).join('');
 
-    var lines = ['Olá, Udicode Studio! Preciso de: ' + (has ? n.service : '') + '.'];
+    var lines = ['Olá, UdiCode Studio! Preciso de: ' + (has ? n.service : '') + '.'];
     if (list.length) {
       lines.push('', 'Quero incluir:');
       list.forEach(function (m) { lines.push('• ' + m.name + (m.premium ? ' (Premium)' : '')); });
@@ -428,7 +426,7 @@
 
   var val = function (k) { return $('#f-' + k).value.trim(); };
   function formMessage() {
-    var lines = ['Olá, Udicode Studio! Meu nome é ' + val('nome') + '.', 'Tenho interesse em: ' + val('servico') + '.'];
+    var lines = ['Olá, UdiCode Studio! Meu nome é ' + val('nome') + '.', 'Tenho interesse em: ' + val('servico') + '.'];
     if (val('mensagem')) lines.push('', val('mensagem'));
     if (val('email')) lines.push('', 'Se preferir, envie a proposta para ' + val('email') + '.');
     lines.push('', 'Gostaria de receber um orçamento.');

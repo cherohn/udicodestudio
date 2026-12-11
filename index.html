@@ -1,15 +1,15 @@
-﻿<!doctype html>
+<!doctype html>
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Udicode Studio | Sites e presença digital para o seu negócio</title>
-  <meta name="description" content="Udicode Studio: equipe de desenvolvimento web em Uberlândia, no Triângulo Mineiro. Sites institucionais, landing pages, lojas virtuais e presença no Google, com atendimento direto de quem faz, online ou presencial.">
-  <meta name="theme-color" content="#26331a">
+  <title>UdiCode Studio | Sites e presença digital para o seu negócio</title>
+  <meta name="description" content="UdiCode Studio: equipe de desenvolvimento web em Uberlândia, no Triângulo Mineiro. Sites institucionais, landing pages, lojas virtuais e presença no Google, com atendimento direto de quem faz, online ou presencial.">
+  <meta name="theme-color" content="#0F172A">
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
-  <meta property="og:site_name" content="Udicode Studio">
-  <meta property="og:title" content="Udicode Studio | Você fala direto com quem faz o seu site">
+  <meta property="og:site_name" content="UdiCode Studio">
+  <meta property="og:title" content="UdiCode Studio | Você fala direto com quem faz o seu site">
   <meta property="og:description" content="Sites, lojas virtuais e presença no Google para negócios de Uberlândia e do Triângulo Mineiro. Valores e prazos de referência na página.">
   <meta name="twitter:card" content="summary">
   <link rel="icon" type="image/svg+xml" href="udicode-icone.svg">
@@ -17,8 +17,6 @@
     /* Aplica o tema salvo antes da pintura, para não piscar. */
     try { var t = localStorage.getItem('orbita-theme-v2'); if (t === 'dark' || t === 'light') document.documentElement.setAttribute('data-theme', t); } catch (e) {}
   </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script src="orbita.config.js" defer></script>
   <script src="script.js" defer></script>
@@ -34,15 +32,19 @@
   <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16"/><path d="M4 12h16"/><path d="M4 18h16"/></symbol>
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="9" cy="7" r="4"/><path d="M3 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/><path d="M21 21v-2a4 4 0 0 0-3-3.85"/></symbol>
+  <symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 13h6"/><path d="M9 17h4"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
 </svg>
 
 <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
 <header class="site-header">
   <div class="container header-bar">
-    <a class="brand" href="#inicio" aria-label="Udicode Studio, voltar ao início">
-      <img src="udicode-icone.svg" alt="" width="36" height="36">
-      <span data-brand-name data-wordmark>Udicode Studio</span>
+    <a class="brand" href="#inicio" aria-label="UdiCode Studio, voltar ao início">
+      <img src="udicode-icone.svg" alt="" width="38" height="38">
+      <span data-brand-name data-wordmark>UdiCode Studio</span>
     </a>
     <nav class="main-nav" aria-label="Principal" data-nav></nav>
     <div class="header-actions">
@@ -72,12 +74,11 @@
 <section id="inicio" class="container hero" aria-labelledby="t-hero">
   <div class="hero-grid">
     <div class="hero-copy" data-reveal>
-      <span class="eyebrow eyebrow-muted" data-place>Uberlândia · Triângulo Mineiro</span>
-      <h1 id="t-hero">Você fala direto com quem faz o seu site.</h1>
+      <h1 id="t-hero">Você fala direto com <em>quem faz</em> o seu site.</h1>
       <p class="hero-slogan">Ideias que ganham espaço na internet.</p>
       <p class="hero-lead">Sites, lojas virtuais e presença no Google para profissionais autônomos, pequenos negócios e empresas, do primeiro briefing ao suporte depois da entrega. Atendimento online ou presencial em Uberlândia.</p>
       <div class="hero-actions">
-        <a href="#monte" class="btn btn-primary btn-lg">Montar projeto <svg class="icon" width="18" height="18" stroke-width="2.25" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+        <a href="#monte" class="btn btn-primary btn-lg">Montar projeto <svg class="icon icon-go" width="18" height="18" stroke-width="2.25" aria-hidden="true"><use href="#i-arrow"/></svg></a>
         <a href="#servicos" class="btn btn-secondary btn-lg">Ver serviços</a>
       </div>
       <div class="hero-team">
@@ -85,40 +86,44 @@
         <p data-hero-team-text>A mesma equipe cuida do seu projeto do começo ao fim. Sem intermediários.</p>
       </div>
     </div>
-    <figure class="spec" data-reveal aria-labelledby="spec-cap">
+    <div class="hero-stage">
+    <span class="shard shard-a" aria-hidden="true"></span>
+    <span class="shard shard-b" aria-hidden="true"></span>
+    <span class="shard shard-c" aria-hidden="true"></span>
+    <figure class="spec" aria-labelledby="spec-cap">
       <div class="spec-head">
-        <span class="spec-stamp">Exemplo</span>
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
         <span class="spec-doc">Ficha de projeto</span>
+        <span class="spec-stamp">Exemplo</span>
       </div>
       <div class="spec-body" data-hero-spec></div>
       <figcaption id="spec-cap" class="spec-cap">Ficha de exemplo com os valores de referência da página. A sua é montada a partir do briefing.</figcaption>
     </figure>
+    </div>
   </div>
 </section>
 
 <section id="quem-somos" class="section" aria-labelledby="t-quem">
-  <div class="container split">
-    <div class="split-label"><span class="eyebrow">01 · Quem somos</span></div>
+  <div class="container narrow">
     <div class="split-body" data-reveal>
       <h2 id="t-quem" class="about-title">Três pessoas cuidando do seu projeto, do primeiro contato ao site no ar.</h2>
-      <p class="about-lead">O Udicode Studio é uma equipe brasileira e independente que cuida de cada projeto de ponta a ponta: entendemos o seu negócio, desenhamos a experiência e escrevemos o código. Você fala direto com quem faz, sem intermediários.</p>
+      <p class="about-lead">O UdiCode Studio é uma equipe brasileira e independente que cuida de cada projeto de ponta a ponta: entendemos o seu negócio, desenhamos a experiência e escrevemos o código. Você fala direto com quem faz, sem intermediários.</p>
       <ul class="pillars">
-        <li><h3>Quem atende é quem faz</h3><p>O seu pedido não é repassado para terceiros. Você conversa com a própria equipe que faz o site.</p></li>
-        <li><h3>Proposta por escrito antes de começar</h3><p>Escopo, prazo e investimento ficam combinados no papel antes da primeira linha de código.</p></li>
-        <li><h3>Online ou presencial</h3><p>A conversa pode ser pelo WhatsApp ou pessoalmente em Uberlândia, como for melhor para você.</p></li>
+        <li><span class="pi" aria-hidden="true"><svg class="icon" width="22" height="22" stroke-width="2"><use href="#i-user"/></svg></span><h3>Quem atende é quem faz</h3><p>O seu pedido não é repassado para terceiros. Você conversa com a própria equipe que faz o site.</p></li>
+        <li><span class="pi" aria-hidden="true"><svg class="icon" width="22" height="22" stroke-width="2"><use href="#i-doc"/></svg></span><h3>Proposta por escrito antes de começar</h3><p>Escopo, prazo e investimento ficam combinados no papel antes da primeira linha de código.</p></li>
+        <li><span class="pi" aria-hidden="true"><svg class="icon" width="22" height="22" stroke-width="2"><use href="#i-pin"/></svg></span><h3>Online ou presencial</h3><p>A conversa pode ser pelo WhatsApp ou pessoalmente em Uberlândia, como for melhor para você.</p></li>
       </ul>
-      <h3 class="team-title">A equipe</h3>
+      <h3 class="team-title label">A equipe</h3>
       <ul class="team" data-team></ul>
     </div>
   </div>
 </section>
 
-<section id="servicos" class="section" aria-labelledby="t-servicos">
+<section id="servicos" class="section section-alt" aria-labelledby="t-servicos">
   <div class="container">
-    <div class="split section-head">
-      <div class="split-label"><span class="eyebrow">02 · O que fazemos</span></div>
+    <div class="section-head">
       <div class="split-body" data-reveal>
-        <h2 id="t-servicos" class="h2">Serviços para cada etapa da sua presença digital.</h2>
+        <h2 id="t-servicos" class="h2">Serviços para cada etapa da sua <em>presença digital</em>.</h2>
         <p class="lead">Valores e prazos são referências. O orçamento final depende do escopo de cada projeto.</p>
         <p class="lead-note" data-services-note hidden></p>
       </div>
@@ -132,7 +137,6 @@
     </div>
     <article id="sob-medida" class="custom" aria-labelledby="t-sob-medida" data-reveal>
       <div class="custom-main">
-        <span class="kicker" data-custom-kicker>Sob medida</span>
         <h3 id="t-sob-medida" data-custom-name>Projeto sob medida</h3>
         <div data-custom style="display:contents"></div>
       </div>
@@ -149,8 +153,7 @@
 
 <section id="pacotes" class="section" aria-labelledby="t-pacotes">
   <div class="container">
-    <div class="split section-head">
-      <div class="split-label"><span class="eyebrow">03 · Níveis de escopo</span></div>
+    <div class="section-head">
       <div class="split-body" data-reveal>
         <h2 id="t-pacotes" class="h2">Três níveis de escopo para orientar a conversa.</h2>
         <p class="lead">Cada nível corresponde a serviços da lista acima e parte do valor de referência deles. O escopo e o prazo são confirmados na proposta.</p>
@@ -158,16 +161,15 @@
     </div>
     <div class="packages" data-packages data-reveal></div>
     <div class="optionals-row">
-      <span id="t-opcionais">Opcionais em qualquer nível</span>
+      <span id="t-opcionais" class="label">Opcionais em qualquer nível</span>
       <ul class="optionals" data-optionals aria-labelledby="t-opcionais"></ul>
     </div>
   </div>
 </section>
 
-<section id="monte" class="section" aria-labelledby="t-monte">
+<section id="monte" class="section section-alt" aria-labelledby="t-monte">
   <div class="container">
-    <div class="split section-head">
-      <div class="split-label"><span class="eyebrow">04 · Monte seu projeto</span></div>
+    <div class="section-head">
       <div class="split-body" data-reveal>
         <h2 id="t-monte" class="h2">Conte o que você precisa e envie pelo WhatsApp.</h2>
         <p class="lead">Três passos curtos. Montamos a mensagem para você, e o orçamento vem depois da conversa.</p>
@@ -223,10 +225,9 @@
   </div>
 </section>
 
-<section id="como-funciona" class="section" aria-labelledby="t-como">
+<section id="como-funciona" class="section section-dark" aria-labelledby="t-como">
   <div class="container">
-    <div class="split section-head" style="margin-bottom:48px">
-      <div class="split-label"><span class="eyebrow">05 · Como funciona</span></div>
+    <div class="section-head">
       <div class="split-body" data-reveal>
         <h2 id="t-como" class="h2">Cinco etapas, do briefing ao suporte.</h2>
       </div>
@@ -236,8 +237,7 @@
 </section>
 
 <section id="faq" class="section" aria-labelledby="t-faq">
-  <div class="container split">
-    <div class="split-label"><span class="eyebrow">06 · Perguntas frequentes</span></div>
+  <div class="container narrow">
     <div class="split-body">
       <h2 id="t-faq" class="h2 faq-title">Dúvidas comuns antes de começar.</h2>
       <div class="faq" data-faq></div>
@@ -248,8 +248,7 @@
 <section id="contato" class="section" aria-labelledby="t-contato">
   <div class="container contact-grid">
     <div class="contact-info" data-reveal>
-      <span class="eyebrow">07 · Contato</span>
-      <h2 id="t-contato">Vamos tirar sua ideia do papel?</h2>
+      <h2 id="t-contato">Vamos tirar sua ideia <em>do papel?</em></h2>
       <p class="lead">Conte o que você precisa. Respondemos com as próximas etapas e uma proposta de orçamento.</p>
       <p class="responder" data-responder hidden></p>
       <dl class="channels">
@@ -307,14 +306,14 @@
 <footer class="site-footer">
   <div class="container">
     <div class="footer-top">
-      <a class="footer-brand" href="#inicio" aria-label="Udicode Studio, voltar ao início">
-        <img src="udicode-icone.svg" alt="" width="48" height="48">
-        <span class="text"><strong data-brand-name data-wordmark>Udicode Studio</strong><small>Ideias que ganham espaço na internet.</small></span>
+      <a class="footer-brand" href="#inicio" aria-label="UdiCode Studio, voltar ao início">
+        <img src="udicode-icone.svg" alt="" width="52" height="52">
+        <span class="text"><strong data-brand-name data-wordmark>UdiCode Studio</strong><small>Ideias que ganham espaço na internet.</small></span>
       </a>
       <nav class="footer-nav" aria-label="Rodapé"><ul data-nav-footer></ul></nav>
     </div>
     <div class="footer-bottom">
-      <span>© <span data-year>2026</span> <span data-brand-name>Udicode Studio</span>. Todos os direitos reservados.</span>
+      <span>© <span data-year>2026</span> <span data-brand-name>UdiCode Studio</span>. Todos os direitos reservados.</span>
       <span>Feito em <span data-place>Uberlândia · Triângulo Mineiro</span>.</span>
     </div>
   </div>

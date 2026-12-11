@@ -1,8 +1,8 @@
-/* Udicode Studio — configuração editável do site.
+/* UdiCode Studio — configuração editável do site.
    Marca, contatos, redes, listas de conteúdo e fotos da equipe ficam aqui. */
 window.ORBITA_CONFIG = {
   brand: {
-    name: 'Udicode Studio',
+    name: 'UdiCode Studio',
     logo: 'udicode-icone.svg',
     year: 2026,
     place: 'Uberlândia · Triângulo Mineiro'
