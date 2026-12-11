@@ -1,12 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="UdiCode Studio">
-  <!-- UdiCode Studio: símbolo U/C em hexágono isométrico, gradiente Royal Blue #2563EB → Teal #14B8A6. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="30 51 290 290" width="64" height="64" role="img" aria-label="UdiCode Studio">
+  <!-- UdiCode Studio: símbolo U/C oficial, vetorizado da arte da marca. Royal Blue → Teal. -->
   <defs>
-    <linearGradient id="udc-g" x1="8" y1="6" x2="56" y2="60" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#1D4ED8"/>
-      <stop offset=".5" stop-color="#2563EB"/>
-      <stop offset="1" stop-color="#14B8A6"/>
+    <linearGradient id="udc-l" x1="0" y1="90" x2="0" y2="332" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2D67EF"/><stop offset=".6" stop-color="#2659DD"/><stop offset="1" stop-color="#1D43B4"/>
+    </linearGradient>
+    <linearGradient id="udc-r" x1="150" y1="300" x2="300" y2="214" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2B57BE"/><stop offset=".55" stop-color="#11B4BC"/><stop offset="1" stop-color="#02E0B7"/>
+    </linearGradient>
+    <linearGradient id="udc-c" x1="150" y1="90" x2="310" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2A64EC"/><stop offset=".6" stop-color="#245BE2"/><stop offset="1" stop-color="#1C42AC"/>
     </linearGradient>
   </defs>
-  <path fill="url(#udc-g)" d="M7 18.5 17 12.7V41.7L32 50.4 47 41.7V37.8L57 32V47.5L32 62 7 47.5Z"/>
-  <path fill="url(#udc-g)" d="M22 9.8 32 4 57 18.5V28.3L32 13.8V34L22 39.8Z"/>
+  <path fill="url(#udc-l)" d="M40 96 96 63V234L150 265V332L40 266Z"/>
+  <path fill="url(#udc-r)" d="M150 265 300 180V246L150 332Z"/>
+  <path fill="url(#udc-c)" d="M148 102 218 60 310 106V122L264 148 214 121 200 129V212L148 240Z"/>
 </svg>
